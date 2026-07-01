@@ -28,12 +28,10 @@ The App does not knowingly collect any information from children under the age o
 Permissions
 The App requests the following permissions:
 
-Internet — to fetch prayer times from the Aladhan API
+Internet — used only on first launch and when switching cities to fetch prayer times from the Aladhan API. Once prayer times are downloaded, they are cached locally on your device and the App functions fully offline.
 Notifications — to deliver prayer time alerts
 Exact Alarms — to schedule prayer notifications at precise times
 Receive Boot Completed — to reschedule notifications after device restart
-Changes to This Policy
-We may update this policy from time to time. Any changes will be reflected by the updated date at the top of this page.
 
 Contact
 If you have any questions about this privacy policy, please contact us at:
